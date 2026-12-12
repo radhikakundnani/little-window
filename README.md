@@ -6,7 +6,9 @@ a tiny internet café for slow days & soft photos.
 
 ![little window demo](media/demo.gif)
 
-🎧 [watch the full demo with sound](media/demo.mp4) (it has a little late night jazz playing under it)
+🎧  https://github.com/user-attachments/assets/baaa472b-56be-4915-86b8-d6d787d6b1b9
+
+ (it has a little late night jazz playing under it)
 
 ---
 
