@@ -1,6 +1,6 @@
 # little window ✿
 
-a tiny internet café for slow days & soft photos.
+a little window to make something.
 
 **→ [littlewindow.netlify.app](https://littlewindow.netlify.app)**
 
